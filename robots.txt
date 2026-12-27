@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://akdim.ru/sitemap.xml
